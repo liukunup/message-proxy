@@ -1,10 +1,14 @@
 [project]
-name = "backend"
+name = "message-proxy-backend"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+description = "Cloudflare Workers message proxy backend"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "workers-python>=0.1.0",
+    "pyjwt>=2.8.0",
+    "bcrypt>=4.1.0",
+    "D1-python>=0.1.0",
+]
 
 [dependency-groups]
 dev = [
