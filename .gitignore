@@ -1,0 +1,21 @@
+# Project
+backend/.venv/
+backend/node_modules/
+backend/.wrangler/
+backend/dist/
+
+# WebUI
+webui/.next/
+webui/out/
+
+# Agent
+agent/vendor/
+agent/bin/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Worktrees
+.worktrees/
