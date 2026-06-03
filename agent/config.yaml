@@ -1,0 +1,20 @@
+server:
+  url: "https://your-worker.workers.dev"
+  poll_timeout: 30
+  heartbeat_interval: 60
+
+agent:
+  id: ""  # Empty = auto-generate on first run
+  name: "my-agent"
+  tags: ["production"]
+  capabilities: ["http", "shell"]
+  key: "your-pre-shared-key"
+
+executor:
+  http:
+    timeout: 60
+    max_response_size: 1048576
+  shell:
+    timeout: 300
+    allowed_commands: []
+    blocked_commands: ["rm -rf /", "shutdown"]
